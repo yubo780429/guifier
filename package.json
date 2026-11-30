@@ -15,10 +15,10 @@
     "deploy": "npm run build && wrangler deploy",
     "cf-typegen": "wrangler types"
   },
-  "dependencies": {
+"dependencies": {
     "@codemirror/language": "^6.11.0",
     "fast-xml-parser": "^5.3.6",
-    "svelte-codemirror-editor": "^5.0.0",
+    "svelte-codemirror-editor": "latest",
     "toml-patch": "^0.5.2",
     "yaml": "^2.7.0"
   },
