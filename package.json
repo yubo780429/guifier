@@ -16,11 +16,11 @@
     "cf-typegen": "wrangler types"
   },
 "dependencies": {
-    "@codemirror/language": "^6.11.0",
-    "fast-xml-parser": "^5.3.6",
+    "@codemirror/language": "latest",
+    "fast-xml-parser": "latest",
     "svelte-codemirror-editor": "latest",
-    "toml-patch": "^0.5.2",
-    "yaml": "^2.7.0"
+    "toml-patch": "latest",
+    "yaml": "latest"
   },
 "devDependencies": {
     "@sveltejs/adapter-cloudflare": "^7.2.0",
